@@ -1,0 +1,10 @@
+# Core solver, board parsing and CLI need only the Python standard library.
+#
+# Vision (reading a board from a screenshot) needs:
+opencv-python>=4.5
+numpy>=1.21
+#
+# Backends:
+#   android       -> needs the `adb` binary on PATH (Android platform-tools), no pip deps
+#   macos_mirror  -> needs `cliclick` (brew install cliclick), no pip deps
+#   manual        -> no extra deps

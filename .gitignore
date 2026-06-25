@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.arrow_macro_tmp/
+calib.json
+*.png
+!templates/*.png
+.venv/
